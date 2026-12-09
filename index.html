@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera — Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Alex Rivera — Portfolio</h1>
+    <div class="header-controls">
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img class="avatar" src="images/profile-avatar.svg"
+          alt="Illustrated portrait of Alex Rivera, front-end web developer">
+        <div>
+          <p>Hello! I am <strong>Alex Rivera</strong>, a front-end web developer focused on building clean, accessible,
+            and responsive websites using semantic HTML and modern CSS.</p>
+          <p>I enjoy turning ideas into structured web interfaces that work smoothly for every user.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Semantic HTML5 Markup</li>
+        <li>Responsive CSS Grid &amp; Flexbox</li>
+        <li>Web Accessibility (WCAG &amp; Alt Text)</li>
+        <li>JavaScript Fundamentals</li>
+        <li>Git &amp; VS Code Workflow</li>
+        <li>UI Prototyping &amp; Wireframing</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img src="images/project-weather.svg"
+            alt="Weather Forecast Dashboard interface showing temperature and three-day forecast cards">
+          <div class="card-body">
+            <h3>Weather Forecast Dashboard</h3>
+            <p>A clean daily and 3-day weather interface built with semantic HTML sections and accessible status labels.
+            </p>
+            <a href="#contact">Request Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project-tasks.svg"
+            alt="Task and Habit Tracker interface showing completed and pending checklist items">
+          <div class="card-body">
+            <h3>Task &amp; Habit Tracker</h3>
+            <p>An everyday productivity board organizing daily checklists with clear visual hierarchy and
+              keyboard-friendly controls.</p>
+            <a href="#contact">Request Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project-recipes.svg"
+            alt="Community Recipe Hub card showing a featured dish illustration and recipe summary">
+          <div class="card-body">
+            <h3>Community Recipe Hub</h3>
+            <p>A multi-section recipe showcase featuring structured ingredient lists, preparation steps, and nutrition
+              notes.</p>
+            <a href="#contact">Request Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <p id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></p>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2026 Alex Rivera. Built with semantic HTML5 in VS Code.</small>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&#8593; Back to Top</button>
+</body>
+
+</html>
